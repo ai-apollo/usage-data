@@ -7,6 +7,8 @@
 //   サービスごとに「使用量％・残り・リセット日時」を表示する。
 // - 自動取得できるのは Muse・Grok・ChatGPT(Codex)・Google Colab（モカ側で取得を確認済み）。
 //   ChatGPT(Codex) は Mac 上の Codex セッション記録から、Colab は残りCUをモカ側で取得する。
+// - Tripo は Studio のクレジットが API と別会計で、Studio 残高を自動取得できる
+//   公開経路がないため「自動取得不可」と表示する（API残高は別プール）。
 // - Gemini は公開APIがなく自動取得できないため、
 //   数字があるふりをせず「自動取得不可」と表示する。
 //   どうしても数字を置きたい場合は、下の MANUAL に手入力できる（手入力と明示される）。
@@ -24,17 +26,19 @@ const MANUAL = {
   grok: null,
   codex: null,
   colab: null,
+  tripo: null,
   gemini: null,
 };
 
 // ===== ここから下は通常いじらない =====
 const WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
-const SERVICE_ORDER = ["Muse", "grok", "codex", "colab", "gemini"];
+const SERVICE_ORDER = ["Muse", "grok", "codex", "colab", "tripo", "gemini"];
 const SERVICE_NAMES = {
   Muse: "Muse",
   grok: "Grok",
   codex: "ChatGPT / Codex",
   colab: "Google Colab",
+  tripo: "Tripo",
   gemini: "Gemini",
 };
 
