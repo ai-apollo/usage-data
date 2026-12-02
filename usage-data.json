@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:09:03.569457+09:00",
+  "generatedAt": "2026-12-02T22:13:29.911187+09:00",
   "services": [
     {
       "id": "Muse",
@@ -39,12 +39,6 @@
       "name": "Tripo",
       "status": "unavailable",
       "reason": "StudioのクレジットはAPIと別会計で、Studio残高を自動取得できる公開経路がない（API残高は別プール）。1日1回の画面確認で手入力する"
-    },
-    {
-      "id": "gemini",
-      "name": "Gemini",
-      "status": "unavailable",
-      "reason": "サブスク使用量の公開された取得手段なし。1日1回、Geminiの使用量上限ページの画面確認で手入力する"
     }
   ]
 }
