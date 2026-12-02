@@ -35,14 +35,12 @@ const MANUAL = {
 
 // ===== ここから下は通常いじらない =====
 const WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
-const SERVICE_ORDER = ["Muse", "grok", "codex", "colab", "tripo", "gemini"];
+const SERVICE_ORDER = ["Muse", "grok", "codex", "colab"];
 const SERVICE_NAMES = {
   Muse: "Claude",
   grok: "Grok",
   codex: "ChatGPT / Codex",
   colab: "Google Colab",
-  tripo: "Tripo",
-  gemini: "Gemini",
 };
 
 function fmtDateTime(iso) {
