@@ -34,7 +34,7 @@ const MANUAL = {
 const WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
 const SERVICE_ORDER = ["Muse", "grok", "codex", "colab", "tripo", "gemini"];
 const SERVICE_NAMES = {
-  Muse: "Muse",
+  Muse: "Claude",
   grok: "Grok",
   codex: "ChatGPT / Codex",
   colab: "Google Colab",
@@ -184,7 +184,7 @@ async function buildWidget() {
     } else if (svc && svc.status === "ok") {
       renderOkService(widget, svc, textColor, subColor);
     } else if (id === "Muse" && !svc) {
-      const t = widget.addText("Muse　未取得（データURL未設定または通信エラー）");
+      const t = widget.addText("Claude　未取得（データURL未設定または通信エラー）");
       t.font = Font.systemFont(12);
       t.textColor = subColor;
       t.lineLimit = 2;
