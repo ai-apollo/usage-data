@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:46:59.688084+09:00",
+  "generatedAt": "2026-12-02T14:50:04.181377+09:00",
   "services": [
     {
       "id": "Muse",
@@ -22,7 +22,7 @@
       "id": "codex",
       "name": "ChatGPT / Codex",
       "status": "unavailable",
-      "reason": "公開APIなし（手段はCodex CLIのログイン＋非公式APIのみ・未検証）"
+      "reason": "未検証（このVMのCodexは未ログイン。ログインはMac側にあり、Macへ接続できず確認できていない。推測値は入れない）"
     },
     {
       "id": "gemini",
