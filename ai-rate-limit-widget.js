@@ -8,10 +8,13 @@
 // - 自動取得できるのは Muse・Grok・ChatGPT(Codex)・Google Colab（モカ側で取得を確認済み）。
 //   ChatGPT(Codex) は Mac 上の Codex セッション記録から、Colab は残りCUをモカ側で取得する。
 // - Tripo は Studio のクレジットが API と別会計で、Studio 残高を自動取得できる
-//   公開経路がないため「自動取得不可」と表示する（API残高は別プール）。
-// - Gemini は公開APIがなく自動取得できないため、
-//   数字があるふりをせず「自動取得不可」と表示する。
-//   どうしても数字を置きたい場合は、下の MANUAL に手入力できる（手入力と明示される）。
+//   公開経路がない（API残高は別プール）。代わりに1日1回、Tripo Studio 画面の
+//   クレジット数をモカが確認してデータ側に手入力する（status: "manual" で届く）。
+//   手入力の記録がない間は「自動取得不可」と表示する。
+// - Gemini も公開APIがなく自動取得できない。Gemini の「使用量上限」ページに
+//   Weekly limit の使用率とリセット日時が出るので、1日1回その画面を確認して
+//   データ側に手入力する（同じく status: "manual"）。記録がない間は「自動取得不可」。
+//   このスクリプト内の MANUAL に直接書く方法も残してある（データ側が優先）。
 // - データが取れなかったときは「未取得」と出す。古い数字や推測の数字は出さない。
 
 // ===== ここを書き換える: データの置き場URL =====
@@ -126,6 +129,41 @@ function renderBalanceService(widget, svc, textColor, subColor) {
   subText.lineLimit = 1;
 }
 
+function renderManualService(widget, svc, textColor, subColor) {
+  // データ側の手入力（status: "manual"）。1日1回の画面確認で入れた値。
+  if (svc.balanceText) {
+    const title = widget.addText(`${svc.name}　${svc.balanceText}`);
+    title.font = Font.semiboldSystemFont(13);
+    title.textColor = textColor;
+    if (svc.balanceNote) {
+      const note = widget.addText(svc.balanceNote);
+      note.font = Font.systemFont(10);
+      note.textColor = subColor;
+      note.lineLimit = 1;
+    }
+  } else if (typeof svc.weeklyUsedPercent === "number") {
+    const used = svc.weeklyUsedPercent;
+    const title = widget.addText(`${svc.name}　週間 ${used}% 使用`);
+    title.font = Font.semiboldSystemFont(13);
+    title.textColor = textColor;
+    const barText = widget.addText(`${bar(used)}  残り ${100 - used}%`);
+    barText.font = Font.systemFont(11);
+    barText.textColor = percentColor(used);
+    if (svc.weeklyResetAt) {
+      const subText = widget.addText(`リセット ${fmtDateTime(svc.weeklyResetAt)}`);
+      subText.font = Font.systemFont(10);
+      subText.textColor = subColor;
+      subText.lineLimit = 1;
+    }
+  }
+  if (svc.manualUpdatedAt) {
+    const upd = widget.addText(`手入力 ${fmtTime(svc.manualUpdatedAt)} 時点`);
+    upd.font = Font.systemFont(10);
+    upd.textColor = subColor;
+    upd.lineLimit = 1;
+  }
+}
+
 function renderUnavailableService(widget, id, svc, textColor, subColor) {
   const name = SERVICE_NAMES[id] || (svc && svc.name) || id;
   const manual = MANUAL[id];
@@ -183,6 +221,8 @@ async function buildWidget() {
       renderBalanceService(widget, svc, textColor, subColor);
     } else if (svc && svc.status === "ok") {
       renderOkService(widget, svc, textColor, subColor);
+    } else if (svc && svc.status === "manual") {
+      renderManualService(widget, svc, textColor, subColor);
     } else if (id === "Muse" && !svc) {
       const t = widget.addText("Claude　未取得（データURL未設定または通信エラー）");
       t.font = Font.systemFont(12);

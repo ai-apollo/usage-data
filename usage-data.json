@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:08:28.285041+09:00",
+  "generatedAt": "2026-12-02T18:23:40.080046+09:00",
   "services": [
     {
       "id": "Muse",
@@ -24,7 +24,7 @@
       "status": "ok",
       "weeklyUsedPercent": 3,
       "weeklyResetAt": "2026-12-09T15:59:36+09:00",
-      "rateLimitObservedAt": "2026-12-02T17:56:52.931000+09:00",
+      "rateLimitObservedAt": "2026-12-02T18:24:02.688000+09:00",
       "planType": "prolite"
     },
     {
@@ -38,13 +38,13 @@
       "id": "tripo",
       "name": "Tripo",
       "status": "unavailable",
-      "reason": "StudioのクレジットはAPIと別会計で、Studio残高を自動取得できる公開経路がない（API残高は別プール）"
+      "reason": "StudioのクレジットはAPIと別会計で、Studio残高を自動取得できる公開経路がない（API残高は別プール）。1日1回の画面確認で手入力する"
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "status": "unavailable",
-      "reason": "サブスク使用量の公開された取得手段なし"
+      "reason": "サブスク使用量の公開された取得手段なし。1日1回、Geminiの使用量上限ページの画面確認で手入力する"
     }
   ]
 }
