@@ -5,8 +5,9 @@
 // 仕組み:
 // - モカ（VM側）が定期的に作る usage-data.json を DATA_URL から読み、
 //   サービスごとに「使用量％・残り・リセット日時」を表示する。
-// - 自動取得できるのは Muse と Grok（モカ側で取得を確認済み）。
-// - ChatGPT(Codex) / Gemini は公開APIがなく自動取得できないため、
+// - 自動取得できるのは Muse・Grok・ChatGPT(Codex)・Google Colab（モカ側で取得を確認済み）。
+//   ChatGPT(Codex) は Mac 上の Codex セッション記録から、Colab は残りCUをモカ側で取得する。
+// - Gemini は公開APIがなく自動取得できないため、
 //   数字があるふりをせず「自動取得不可」と表示する。
 //   どうしても数字を置きたい場合は、下の MANUAL に手入力できる（手入力と明示される）。
 // - データが取れなかったときは「未取得」と出す。古い数字や推測の数字は出さない。
@@ -22,16 +23,18 @@ const DATA_URL = "https://raw.githubusercontent.com/ai-apollo/usage-data/main/us
 const MANUAL = {
   grok: null,
   codex: null,
+  colab: null,
   gemini: null,
 };
 
 // ===== ここから下は通常いじらない =====
 const WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
-const SERVICE_ORDER = ["Muse", "grok", "codex", "gemini"];
+const SERVICE_ORDER = ["Muse", "grok", "codex", "colab", "gemini"];
 const SERVICE_NAMES = {
   Muse: "Muse",
   grok: "Grok",
   codex: "ChatGPT / Codex",
+  colab: "Google Colab",
   gemini: "Gemini",
 };
 
@@ -83,17 +86,17 @@ function renderOkService(widget, svc, textColor, subColor) {
   barText.font = Font.systemFont(11);
   barText.textColor = percentColor(used);
 
-  let sub = "";
-  if (svc.weeklyResetAt) sub = `リセット ${fmtDateTime(svc.weeklyResetAt)}`;
-  if (svc.extraTokensLeftText) {
-    if (sub) sub += "　";
-    sub += `追加トークン残り ${svc.extraTokensLeftText}`;
-  }
-  if (sub) {
-    const subText = widget.addText(sub);
+  if (svc.weeklyResetAt) {
+    const subText = widget.addText(`リセット ${fmtDateTime(svc.weeklyResetAt)}`);
     subText.font = Font.systemFont(10);
     subText.textColor = subColor;
     subText.lineLimit = 1;
+  }
+  if (svc.extraTokensLeftText) {
+    const extraText = widget.addText(`追加トークン残り ${svc.extraTokensLeftText}`);
+    extraText.font = Font.systemFont(10);
+    extraText.textColor = subColor;
+    extraText.lineLimit = 1;
   }
   if (svc.planExpiresAt) {
     const exp = widget.addText(`現プランは ${fmtTime(svc.planExpiresAt)} で終了予定`);
@@ -101,6 +104,22 @@ function renderOkService(widget, svc, textColor, subColor) {
     exp.textColor = subColor;
     exp.lineLimit = 1;
   }
+  if (svc.rateLimitObservedAt) {
+    const obs = widget.addText(`MacのCodex記録 ${fmtTime(svc.rateLimitObservedAt)} 時点`);
+    obs.font = Font.systemFont(10);
+    obs.textColor = subColor;
+    obs.lineLimit = 1;
+  }
+}
+
+function renderBalanceService(widget, svc, textColor, subColor) {
+  const title = widget.addText(`${svc.name}　${svc.balanceText}`);
+  title.font = Font.semiboldSystemFont(13);
+  title.textColor = textColor;
+  const subText = widget.addText("コンピュートユニット（CU）残高");
+  subText.font = Font.systemFont(10);
+  subText.textColor = subColor;
+  subText.lineLimit = 1;
 }
 
 function renderUnavailableService(widget, id, svc, textColor, subColor) {
@@ -156,7 +175,9 @@ async function buildWidget() {
 
   SERVICE_ORDER.forEach((id, idx) => {
     const svc = byId[id];
-    if (svc && svc.status === "ok") {
+    if (svc && svc.status === "ok" && svc.balanceText) {
+      renderBalanceService(widget, svc, textColor, subColor);
+    } else if (svc && svc.status === "ok") {
       renderOkService(widget, svc, textColor, subColor);
     } else if (id === "Muse" && !svc) {
       const t = widget.addText("Muse　未取得（データURL未設定または通信エラー）");

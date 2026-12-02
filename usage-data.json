@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T15:45:55.115618+09:00",
+  "generatedAt": "2026-12-02T17:19:56.314935+09:00",
   "services": [
     {
       "id": "Muse",
       "name": "Muse",
       "status": "ok",
-      "weeklyUsedPercent": 50,
+      "weeklyUsedPercent": 60,
       "weeklyResetAt": "2026-12-03T15:01:00+09:00",
       "extraTokensUsedPercent": 0,
       "extraTokensLeftText": "約29億トークン",
@@ -15,14 +15,24 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 36,
-      "weeklyResetAt": "2026-12-02T16:06:30.828000+09:00"
+      "weeklyUsedPercent": 1,
+      "weeklyResetAt": "2026-12-09T16:06:30.828000+09:00"
     },
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
-      "status": "unavailable",
-      "reason": "未検証（このVMのCodexは未ログイン。ログインはMac側にあり、Macへ接続できず確認できていない。推測値は入れない）"
+      "status": "ok",
+      "weeklyUsedPercent": 1,
+      "weeklyResetAt": "2026-12-09T15:59:36+09:00",
+      "rateLimitObservedAt": "2026-12-02T17:19:37.428000+09:00",
+      "planType": "prolite"
+    },
+    {
+      "id": "colab",
+      "name": "Google Colab",
+      "status": "ok",
+      "balanceCU": 193.01,
+      "balanceText": "残り 193.01 CU"
     },
     {
       "id": "gemini",
