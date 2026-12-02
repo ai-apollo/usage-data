@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-02T14:45:32.475543+09:00",
+  "services": [
+    {
+      "id": "Muse",
+      "name": "Muse",
+      "status": "ok",
+      "weeklyUsedPercent": 44,
+      "weeklyResetAt": "2026-12-03T15:01:00+09:00",
+      "extraTokensUsedPercent": 0,
+      "extraTokensLeftText": "約29億トークン",
+      "planExpiresAt": "2026-12-12T14:37:00+09:00"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "status": "ok",
+      "weeklyUsedPercent": 36,
+      "weeklyResetAt": "2026-12-02T16:06:30.828000+09:00"
+    },
+    {
+      "id": "codex",
+      "name": "ChatGPT / Codex",
+      "status": "unavailable",
+      "reason": "公開APIなし（手段はCodex CLIのログイン＋非公式APIのみ・未検証）"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "status": "unavailable",
+      "reason": "サブスク使用量の公開された取得手段なし"
+    }
+  ]
+}
