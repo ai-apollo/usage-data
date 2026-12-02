@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:13:29.911187+09:00",
+  "generatedAt": "2026-12-02T22:23:01.826019+09:00",
   "services": [
     {
       "id": "Muse",
@@ -33,12 +33,6 @@
       "status": "ok",
       "balanceCU": 193.01,
       "balanceText": "残り 193.01 CU"
-    },
-    {
-      "id": "tripo",
-      "name": "Tripo",
-      "status": "unavailable",
-      "reason": "StudioのクレジットはAPIと別会計で、Studio残高を自動取得できる公開経路がない（API残高は別プール）。1日1回の画面確認で手入力する"
     }
   ]
 }
