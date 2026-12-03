@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T12:45:53.567073+09:00",
+  "generatedAt": "2026-12-04T00:42:37.384266+09:00",
   "services": [
     {
       "id": "Muse",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 76,
-      "weeklyResetAt": "2026-12-03T15:01:00+09:00",
+      "weeklyUsedPercent": 1,
+      "weeklyResetAt": "2026-12-10T15:01:00+09:00",
       "extraTokensUsedPercent": 0,
       "extraTokensLeftText": "約29億トークン",
       "planExpiresAt": "2026-12-12T14:37:00+09:00"
@@ -15,16 +15,16 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 2,
+      "weeklyUsedPercent": 3,
       "weeklyResetAt": "2026-12-09T16:06:30.828000+09:00"
     },
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
       "status": "ok",
-      "weeklyUsedPercent": 14,
-      "weeklyResetAt": "2026-12-09T15:59:36+09:00",
-      "rateLimitObservedAt": "2026-12-03T12:03:08.871000+09:00",
+      "weeklyUsedPercent": 1,
+      "weeklyResetAt": "2026-12-10T20:00:38+09:00",
+      "rateLimitObservedAt": "2026-12-03T22:50:53.743000+09:00",
       "planType": "prolite"
     },
     {
