@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:48:40.339752+09:00",
+  "generatedAt": "2026-12-03T09:45:50.907635+09:00",
   "services": [
     {
       "id": "Muse",
@@ -22,9 +22,9 @@
       "id": "codex",
       "name": "ChatGPT / Codex",
       "status": "ok",
-      "weeklyUsedPercent": 11,
+      "weeklyUsedPercent": 13,
       "weeklyResetAt": "2026-12-09T15:59:36+09:00",
-      "rateLimitObservedAt": "2026-12-03T03:00:20.943000+09:00",
+      "rateLimitObservedAt": "2026-12-03T08:02:09.805000+09:00",
       "planType": "prolite"
     },
     {
