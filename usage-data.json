@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T00:45:52.715186+09:00",
+  "generatedAt": "2026-12-05T08:05:29.459623+09:00",
   "services": [
     {
       "id": "Muse",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 7,
+      "weeklyUsedPercent": 9,
       "weeklyResetAt": "2026-12-10T15:01:00+09:00",
       "extraTokensUsedPercent": 0,
       "extraTokensLeftText": "約29億トークン",
@@ -15,7 +15,7 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 6,
+      "weeklyUsedPercent": 7,
       "weeklyResetAt": "2026-12-09T16:06:30.828000+09:00"
     },
     {
@@ -24,7 +24,7 @@
       "status": "ok",
       "weeklyUsedPercent": 24,
       "weeklyResetAt": "2026-12-10T20:00:38+09:00",
-      "rateLimitObservedAt": "2026-12-05T00:46:01.900000+09:00",
+      "rateLimitObservedAt": "2026-12-05T00:46:57.677000+09:00",
       "planType": "prolite"
     },
     {
