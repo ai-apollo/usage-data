@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:45:57.294404+09:00",
+  "generatedAt": "2026-12-05T12:45:53.346533+09:00",
   "services": [
     {
       "id": "Muse",
@@ -21,8 +21,11 @@
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
-      "status": "unavailable",
-      "reason": "自動取得に失敗（Macへ接続できなかった、またはCodexの週間レート制限の記録が見つからなかった。推測値は入れない）"
+      "status": "ok",
+      "weeklyUsedPercent": 26,
+      "weeklyResetAt": "2026-12-10T20:00:38+09:00",
+      "rateLimitObservedAt": "2026-12-05T09:13:19.356000+09:00",
+      "planType": "prolite"
     },
     {
       "id": "colab",
