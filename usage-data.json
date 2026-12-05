@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T21:45:51.741456+09:00",
+  "generatedAt": "2026-12-06T00:45:52.412505+09:00",
   "services": [
     {
       "id": "Muse",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 12,
+      "weeklyUsedPercent": 13,
       "weeklyResetAt": "2026-12-10T15:01:00+09:00",
       "extraTokensUsedPercent": 0,
       "extraTokensLeftText": "約29億トークン",
@@ -15,7 +15,7 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 10,
+      "weeklyUsedPercent": 24,
       "weeklyResetAt": "2026-12-09T16:06:30.828000+09:00"
     },
     {
