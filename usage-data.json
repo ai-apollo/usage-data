@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T21:45:50.569715+09:00",
+  "generatedAt": "2026-12-09T08:05:19.473930+09:00",
   "services": [
     {
       "id": "Muse",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 37,
+      "weeklyUsedPercent": 42,
       "weeklyResetAt": "2026-12-10T15:01:00+09:00",
       "extraTokensUsedPercent": 0,
       "extraTokensLeftText": "約29億トークン",
