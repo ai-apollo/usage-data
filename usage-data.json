@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T12:45:51.576827+09:00",
+  "generatedAt": "2026-12-08T20:44:14.723032+09:00",
   "services": [
     {
       "id": "Muse",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 34,
+      "weeklyUsedPercent": 37,
       "weeklyResetAt": "2026-12-10T15:01:00+09:00",
       "extraTokensUsedPercent": 0,
       "extraTokensLeftText": "約29億トークン",
@@ -15,17 +15,14 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 96,
+      "weeklyUsedPercent": 100,
       "weeklyResetAt": "2026-12-09T16:06:30.828000+09:00"
     },
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
-      "status": "ok",
-      "weeklyUsedPercent": 73,
-      "weeklyResetAt": "2026-12-10T20:00:38+09:00",
-      "rateLimitObservedAt": "2026-12-08T12:01:32.320000+09:00",
-      "planType": "prolite"
+      "status": "unavailable",
+      "reason": "自動取得に失敗（Macへ接続できなかった、またはCodexの週間レート制限の記録が見つからなかった。推測値は入れない）"
     },
     {
       "id": "colab",
