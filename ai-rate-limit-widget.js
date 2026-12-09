@@ -12,7 +12,7 @@
 
 // ===== ここを書き換える: データの置き場URL =====
 // モカが更新する usage-data.json のURL。空欄だと Muse も「未取得」になる。
-const DATA_URL = "https://raw.githubusercontent.com/ai-apollo/usage-data/main/usage-data.json";
+const DATA_URL = "https://raw.githubusercontent.com/ai-apollo/usage-data/main/usage-data.json?v=2";
 
 // ===== ここを書き換える: 手入力（任意） =====
 // 自動取得できないサービスの数字を自分で置く場合だけ使う。
@@ -209,7 +209,7 @@ async function buildWidget() {
     const svc = byId[id];
     if (svc && svc.status === "ok" && svc.balanceText) {
       renderBalanceService(widget, svc, textColor, subColor);
-    } else if (svc && svc.status === "ok") {
+    } else if (svc && (svc.status === "ok" || typeof svc.weeklyUsedPercent === "number")) {
       renderOkService(widget, svc, textColor, subColor);
     } else if (svc && svc.status === "manual") {
       renderManualService(widget, svc, textColor, subColor);
