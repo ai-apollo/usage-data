@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T13:32:02.342008+09:00",
+  "generatedAt": "2026-12-09T14:25:52.021476+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
       "weeklyUsedPercent": 78,
-      "weeklyResetAt": "2026-12-11T10:59:59.514006+09:00",
-      "usageObservedAt": "2026-12-09T13:30:47.638665+09:00"
+      "weeklyResetAt": "2026-12-11T11:00:00.053570+09:00",
+      "usageObservedAt": "2026-12-09T14:12:51.187338+09:00"
     },
     {
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 49,
+      "weeklyUsedPercent": 50,
       "weeklyResetAt": "2026-12-10T15:01:00+09:00",
       "extraTokensUsedPercent": 0,
       "extraTokensLeftText": "約29億トークン",
