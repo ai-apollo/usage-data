@@ -5,7 +5,7 @@
 // 仕組み:
 // - モカ（VM側）が定期的に作る usage-data.json を DATA_URL から読み、
 //   サービスごとに「使用量％・残り・リセット日時」を表示する。
-// - 自動取得できるのは Muse・Grok・ChatGPT(Codex)・Google Colab（モカ側で取得を確認済み）。
+// - 自動取得できるのは Muse（このアプリの週間使用量）・Grok・ChatGPT(Codex)・Google Colab（モカ側で取得を確認済み）。
 //   ChatGPT(Codex) は Mac 上の Codex セッション記録から、Colab は残りCUをモカ側で取得する。
 // - 対象はこの4サービスだけ（Tripo・Gemini は 2026-12-02 に本人の指示で対象外）。
 // - データが取れなかったときは「未取得」と出す。古い数字や推測の数字は出さない。
@@ -28,7 +28,7 @@ const MANUAL = {
 const WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
 const SERVICE_ORDER = ["Muse", "grok", "codex", "colab"];
 const SERVICE_NAMES = {
-  Muse: "Claude",
+  Muse: "Muse",
   grok: "Grok",
   codex: "ChatGPT / Codex",
   colab: "Google Colab",
