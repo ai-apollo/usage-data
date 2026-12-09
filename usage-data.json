@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-09T13:00:19.900896+09:00",
+  "generatedAt": "2026-12-09T13:15:58.837121+09:00",
   "services": [
+    {
+      "id": "claude",
+      "name": "Claude",
+      "status": "unavailable",
+      "reason": "自動取得に失敗（Macへ接続できなかった、またはClaude Codeの資格情報・使用量が取得できなかった。推測値は入れない）"
+    },
     {
       "id": "muse",
       "name": "Muse（パワープラン）",
