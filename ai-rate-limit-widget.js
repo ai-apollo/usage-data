@@ -26,7 +26,7 @@ const MANUAL = {
 
 // ===== ここから下は通常いじらない =====
 const WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
-const SERVICE_ORDER = ["Muse", "muse", "grok", "codex", "colab"];
+const SERVICE_ORDER = ["claude", "muse", "grok", "codex", "colab"];
 const SERVICE_NAMES = {
   Muse: "Claude",
   muse: "Muse（パワープラン）",
