@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:52:26.846881+09:00",
+  "generatedAt": "2026-12-12T09:34:46.730324+09:00",
   "services": [
     {
       "id": "claude",
@@ -21,17 +21,14 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 72,
+      "weeklyUsedPercent": 73,
       "weeklyResetAt": "2026-12-16T16:06:30.828000+09:00"
     },
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
-      "status": "ok",
-      "weeklyUsedPercent": 22,
-      "weeklyResetAt": "2026-12-17T20:00:52+09:00",
-      "rateLimitObservedAt": "2026-12-12T02:32:10.601000+09:00",
-      "planType": "prolite"
+      "status": "unavailable",
+      "reason": "自動取得に失敗（Macへ接続できなかった、またはCodexの週間レート制限の記録が見つからなかった。推測値は入れない）"
     },
     {
       "id": "colab",
