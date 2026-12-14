@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T19:00:21.179580+09:00",
+  "generatedAt": "2026-12-14T21:04:55.557516+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
       "weeklyUsedPercent": 35,
-      "weeklyResetAt": "2026-12-18T10:59:59.779255+09:00",
-      "usageObservedAt": "2026-12-14T18:33:58.898348+09:00"
+      "weeklyResetAt": "2026-12-18T10:59:59.609872+09:00",
+      "usageObservedAt": "2026-12-14T21:04:04.982993+09:00"
     },
     {
       "id": "muse",
@@ -29,9 +29,9 @@
       "id": "codex",
       "name": "ChatGPT / Codex",
       "status": "ok",
-      "weeklyUsedPercent": 92,
-      "weeklyResetAt": "2026-12-19T20:56:28+09:00",
-      "rateLimitObservedAt": "2026-12-13T22:01:55.595000+09:00",
+      "weeklyUsedPercent": 19,
+      "weeklyResetAt": "2026-12-17T20:00:52+09:00",
+      "rateLimitObservedAt": "2026-12-11T11:00:40.285000+09:00",
       "planType": "prolite"
     },
     {
