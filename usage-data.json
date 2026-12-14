@@ -1,13 +1,11 @@
 {
-  "generatedAt": "2026-12-14T09:06:45.287147+09:00",
+  "generatedAt": "2026-12-14T10:00:18.470795+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
-      "status": "ok",
-      "weeklyUsedPercent": 32,
-      "weeklyResetAt": "2026-12-18T10:59:59.541554+09:00",
-      "usageObservedAt": "2026-12-14T08:48:36.684981+09:00"
+      "status": "unavailable",
+      "reason": "自動取得に失敗（Macへ接続できなかった、またはClaude Codeの資格情報・使用量が取得できなかった。推測値は入れない）"
     },
     {
       "id": "muse",
@@ -28,11 +26,8 @@
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
-      "status": "ok",
-      "weeklyUsedPercent": 92,
-      "weeklyResetAt": "2026-12-19T20:56:28+09:00",
-      "rateLimitObservedAt": "2026-12-13T22:01:55.595000+09:00",
-      "planType": "prolite"
+      "status": "unavailable",
+      "reason": "自動取得に失敗（Macへ接続できなかった、またはCodexの週間レート制限の記録が見つからなかった。推測値は入れない）"
     },
     {
       "id": "colab",
