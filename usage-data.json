@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T16:07:35.487723+09:00",
+  "generatedAt": "2026-12-16T16:37:35.496973+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
       "weeklyUsedPercent": 54,
-      "weeklyResetAt": "2026-12-18T11:00:00.064401+09:00",
-      "usageObservedAt": "2026-12-16T15:18:39.517623+09:00"
+      "weeklyResetAt": "2026-12-18T11:00:00.967313+09:00",
+      "usageObservedAt": "2026-12-16T16:34:02.825167+09:00"
     },
     {
       "id": "muse",
@@ -21,8 +21,9 @@
     {
       "id": "grok",
       "name": "Grok",
-      "status": "unavailable",
-      "reason": "自動取得に失敗（ログイン済みGrok CLIの/usageから取得できなかった。推測値は入れない）"
+      "status": "ok",
+      "weeklyUsedPercent": 1,
+      "weeklyResetAt": "2026-12-23T16:06:30.828000+09:00"
     },
     {
       "id": "codex",
