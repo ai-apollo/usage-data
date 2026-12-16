@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T17:37:38.621833+09:00",
+  "generatedAt": "2026-12-16T18:07:37.633640+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 55,
-      "weeklyResetAt": "2026-12-18T11:00:00.379309+09:00",
-      "usageObservedAt": "2026-12-16T17:34:08.481583+09:00"
+      "weeklyUsedPercent": 57,
+      "weeklyResetAt": "2026-12-18T11:00:00.311772+09:00",
+      "usageObservedAt": "2026-12-16T18:04:09.426737+09:00"
     },
     {
       "id": "muse",
@@ -38,8 +38,8 @@
       "id": "colab",
       "name": "Google Colab",
       "status": "ok",
-      "balanceCU": 192.59,
-      "balanceText": "残り 192.59 CU"
+      "balanceCU": 192.51,
+      "balanceText": "残り 192.51 CU"
     }
   ]
 }
