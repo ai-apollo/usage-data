@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:37:36.086335+09:00",
+  "generatedAt": "2026-12-16T16:07:35.487723+09:00",
   "services": [
     {
       "id": "claude",
@@ -21,9 +21,8 @@
     {
       "id": "grok",
       "name": "Grok",
-      "status": "ok",
-      "weeklyUsedPercent": 100,
-      "weeklyResetAt": "2026-12-16T16:06:30.828000+09:00"
+      "status": "unavailable",
+      "reason": "自動取得に失敗（ログイン済みGrok CLIの/usageから取得できなかった。推測値は入れない）"
     },
     {
       "id": "codex",
