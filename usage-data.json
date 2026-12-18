@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T09:07:38.171637+09:00",
+  "generatedAt": "2026-12-18T09:37:35.556571+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 91,
+      "weeklyUsedPercent": 92,
       "weeklyResetAt": "2026-12-18T11:00:00+09:00",
-      "usageObservedAt": "2026-12-18T08:41:32.248306+09:00"
+      "usageObservedAt": "2026-12-18T09:11:33.058699+09:00"
     },
     {
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 3,
+      "weeklyUsedPercent": 4,
       "weeklyResetAt": "2026-12-24T15:04:00+09:00"
     },
     {
@@ -26,11 +26,8 @@
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
-      "status": "ok",
-      "weeklyUsedPercent": 40,
-      "weeklyResetAt": "2026-12-22T09:02:40+09:00",
-      "rateLimitObservedAt": "2026-12-18T08:31:27.217000+09:00",
-      "planType": "prolite"
+      "status": "unavailable",
+      "reason": "自動取得に失敗（Macへ接続できなかった、またはCodexの週間レート制限の記録が見つからなかった。推測値は入れない）"
     },
     {
       "id": "colab",
