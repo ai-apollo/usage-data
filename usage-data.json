@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T15:31:40.394751+09:00",
+  "generatedAt": "2026-12-18T18:34:42.467528+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 2,
+      "weeklyUsedPercent": 3,
       "weeklyResetAt": "2026-12-25T11:00:00+09:00",
-      "usageObservedAt": "2026-12-18T15:25:24.313512+09:00"
+      "usageObservedAt": "2026-12-18T18:25:28.368180+09:00"
     },
     {
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 4,
+      "weeklyUsedPercent": 5,
       "weeklyResetAt": "2026-12-24T15:04:00+09:00"
     },
     {
