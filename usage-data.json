@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-20T02:46:45.376062+09:00",
+  "generatedAt": "2026-12-20T07:03:54.350071+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 17,
+      "weeklyUsedPercent": 20,
       "weeklyResetAt": "2026-12-25T11:00:00+09:00",
-      "usageObservedAt": "2026-12-20T02:29:34.180413+09:00"
+      "usageObservedAt": "2026-12-20T07:00:11.104049+09:00"
     },
     {
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 11,
+      "weeklyUsedPercent": 13,
       "weeklyResetAt": "2026-12-24T15:04:00+09:00"
     },
     {
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 36,
+      "weeklyUsedPercent": 37,
       "weeklyResetAt": "2026-12-23T16:06:30.828000+09:00"
     },
     {
