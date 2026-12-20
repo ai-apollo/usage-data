@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T08:38:30.335602+09:00",
+  "generatedAt": "2026-12-20T09:07:36.488410+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 20,
+      "weeklyUsedPercent": 21,
       "weeklyResetAt": "2026-12-25T11:00:00+09:00",
-      "usageObservedAt": "2026-12-20T08:30:13.481477+09:00"
+      "usageObservedAt": "2026-12-20T09:00:14.310835+09:00"
     },
     {
       "id": "muse",
