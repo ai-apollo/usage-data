@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-24T23:07:41.633439+09:00",
+  "generatedAt": "2026-12-26T01:19:08.724453+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 1,
-      "weeklyResetAt": "2026-12-25T11:00:00+09:00",
-      "usageObservedAt": "2026-12-24T22:46:14.258283+09:00"
+      "weeklyUsedPercent": 3,
+      "weeklyResetAt": "2027-01-01T11:00:00+09:00",
+      "usageObservedAt": "2026-12-26T01:14:50.810019+09:00"
     },
     {
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 5,
+      "weeklyUsedPercent": 27,
       "weeklyResetAt": "2026-12-31T15:04:00+09:00"
     },
     {
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 6,
+      "weeklyUsedPercent": 9,
       "weeklyResetAt": "2026-12-30T16:06:30.828000+09:00"
     },
     {
@@ -36,8 +36,8 @@
       "id": "colab",
       "name": "Google Colab",
       "status": "ok",
-      "balanceCU": 192.39,
-      "balanceText": "残り 192.39 CU"
+      "balanceCU": 392.39,
+      "balanceText": "残り 392.39 CU"
     }
   ]
 }
