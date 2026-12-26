@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:35:14.011111+09:00",
+  "generatedAt": "2026-12-26T20:44:08.106299+09:00",
   "services": [
     {
       "id": "claude",
@@ -20,7 +20,7 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 13,
+      "weeklyUsedPercent": 14,
       "weeklyResetAt": "2026-12-30T16:06:30.828000+09:00"
     },
     {
