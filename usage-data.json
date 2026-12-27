@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:16:03.646075+09:00",
+  "generatedAt": "2026-12-27T15:37:36.815694+09:00",
   "services": [
     {
       "id": "claude",
@@ -13,14 +13,14 @@
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 76,
+      "weeklyUsedPercent": 77,
       "weeklyResetAt": "2026-12-31T15:04:00+09:00"
     },
     {
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 21,
+      "weeklyUsedPercent": 22,
       "weeklyResetAt": "2026-12-30T16:06:30.828000+09:00"
     },
     {
