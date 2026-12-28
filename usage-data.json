@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-27T16:30:19.918541+09:00",
+  "generatedAt": "2026-12-27T23:32:36.271750+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 11,
+      "weeklyUsedPercent": 13,
       "weeklyResetAt": "2027-01-01T11:00:00+09:00",
-      "usageObservedAt": "2026-12-27T16:25:51.408167+09:00"
+      "usageObservedAt": "2026-12-27T23:07:28.298007+09:00"
     },
     {
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 79,
+      "weeklyUsedPercent": 84,
       "weeklyResetAt": "2026-12-31T15:04:00+09:00"
     },
     {
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 23,
+      "weeklyUsedPercent": 26,
       "weeklyResetAt": "2026-12-30T16:06:30.828000+09:00"
     },
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
       "status": "ok",
-      "weeklyUsedPercent": 71,
-      "weeklyResetAt": "2026-12-27T12:27:21+09:00",
-      "rateLimitObservedAt": "2026-12-24T12:16:33.976000+09:00",
+      "weeklyUsedPercent": 16,
+      "weeklyResetAt": "2027-01-03T07:41:48+09:00",
+      "rateLimitObservedAt": "2026-12-27T23:30:41.456000+09:00",
       "planType": "prolite"
     },
     {
