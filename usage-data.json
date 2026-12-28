@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:20:28.004383+09:00",
+  "generatedAt": "2026-12-28T20:55:22.955056+09:00",
   "services": [
     {
       "id": "claude",
@@ -7,7 +7,7 @@
       "status": "ok",
       "weeklyUsedPercent": 19,
       "weeklyResetAt": "2027-01-01T11:00:00+09:00",
-      "usageObservedAt": "2026-12-28T20:13:13.568618+09:00"
+      "usageObservedAt": "2026-12-28T20:43:14.332623+09:00"
     },
     {
       "id": "muse",
@@ -20,7 +20,7 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 35,
+      "weeklyUsedPercent": 36,
       "weeklyResetAt": "2026-12-30T16:06:30.828000+09:00"
     },
     {
