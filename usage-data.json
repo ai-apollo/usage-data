@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T18:37:39.953668+09:00",
+  "generatedAt": "2026-12-29T20:17:49.519434+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 28,
+      "weeklyUsedPercent": 29,
       "weeklyResetAt": "2027-01-01T11:00:00+09:00",
-      "usageObservedAt": "2026-12-29T18:12:29.961582+09:00"
+      "usageObservedAt": "2026-12-29T20:03:43.349562+09:00"
     },
     {
       "id": "muse",
@@ -20,7 +20,7 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 46,
+      "weeklyUsedPercent": 51,
       "weeklyResetAt": "2026-12-30T16:06:30.828000+09:00"
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "weeklyUsedPercent": 9,
       "weeklyResetAt": "2027-01-05T08:38:45+09:00",
-      "rateLimitObservedAt": "2026-12-29T18:38:09.486000+09:00",
+      "rateLimitObservedAt": "2026-12-29T18:49:59.399000+09:00",
       "planType": "prolite"
     },
     {
