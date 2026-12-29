@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:07:35.420778+09:00",
+  "generatedAt": "2026-12-29T21:53:14.337715+09:00",
   "services": [
     {
       "id": "claude",
@@ -7,7 +7,7 @@
       "status": "ok",
       "weeklyUsedPercent": 29,
       "weeklyResetAt": "2027-01-01T11:00:00+09:00",
-      "usageObservedAt": "2026-12-29T21:03:46.793246+09:00"
+      "usageObservedAt": "2026-12-29T21:33:48.635943+09:00"
     },
     {
       "id": "muse",
@@ -20,16 +20,16 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 54,
+      "weeklyUsedPercent": 58,
       "weeklyResetAt": "2026-12-30T16:06:30.828000+09:00"
     },
     {
       "id": "codex",
       "name": "ChatGPT / Codex",
       "status": "ok",
-      "weeklyUsedPercent": 11,
+      "weeklyUsedPercent": 12,
       "weeklyResetAt": "2027-01-05T08:38:45+09:00",
-      "rateLimitObservedAt": "2026-12-29T21:07:26.795000+09:00",
+      "rateLimitObservedAt": "2026-12-29T21:09:18.489000+09:00",
       "planType": "prolite"
     },
     {
