@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T10:05:40.828715+09:00",
+  "generatedAt": "2026-12-31T12:19:40.043427+09:00",
   "services": [
     {
       "id": "claude",
       "name": "Claude",
       "status": "ok",
-      "weeklyUsedPercent": 39,
+      "weeklyUsedPercent": 40,
       "weeklyResetAt": "2027-01-01T11:00:00+09:00",
-      "usageObservedAt": "2026-12-31T09:27:23.731647+09:00"
+      "usageObservedAt": "2026-12-31T11:58:30.896349+09:00"
     },
     {
       "id": "muse",
@@ -20,7 +20,7 @@
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 13,
+      "weeklyUsedPercent": 14,
       "weeklyResetAt": "2027-01-06T16:06:30.828000+09:00"
     },
     {
