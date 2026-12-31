@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:07:36.401947+09:00",
+  "generatedAt": "2027-01-01T00:21:46.649913+09:00",
   "services": [
     {
       "id": "claude",
@@ -11,15 +11,14 @@
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 2,
+      "weeklyUsedPercent": 3,
       "weeklyResetAt": "2027-01-07T15:07:00+09:00"
     },
     {
       "id": "grok",
       "name": "Grok",
-      "status": "ok",
-      "weeklyUsedPercent": 17,
-      "weeklyResetAt": "2027-01-06T16:06:30.828000+09:00"
+      "status": "unavailable",
+      "reason": "自動取得に失敗（ログイン済みGrok CLIの/usageから取得できなかった。推測値は入れない）"
     },
     {
       "id": "codex",
