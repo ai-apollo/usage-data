@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:09:57.488493+09:00",
+  "generatedAt": "2027-01-02T01:37:38.032752+09:00",
   "services": [
     {
       "id": "claude",
@@ -31,8 +31,8 @@
       "id": "colab",
       "name": "Google Colab",
       "status": "ok",
-      "balanceCU": 191.01,
-      "balanceText": "残り 191.01 CU"
+      "balanceCU": 190.36,
+      "balanceText": "残り 190.36 CU"
     }
   ]
 }
