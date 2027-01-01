@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:27:01.702913+09:00",
+  "generatedAt": "2027-01-01T19:56:36.355265+09:00",
   "services": [
     {
       "id": "claude",
@@ -11,8 +11,10 @@
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 13,
-      "weeklyResetAt": "2027-01-07T15:07:00+09:00"
+      "weeklyUsedPercent": 14,
+      "weeklyResetAt": "2027-01-07T15:07:00+09:00",
+      "extraTokensUsedPercent": 14,
+      "extraTokensLeftText": "約25億トークン"
     },
     {
       "id": "grok",
