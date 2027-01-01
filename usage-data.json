@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:07:36.694667+09:00",
+  "generatedAt": "2027-01-02T03:29:50.181074+09:00",
   "services": [
     {
       "id": "claude",
@@ -11,7 +11,7 @@
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 17,
+      "weeklyUsedPercent": 18,
       "weeklyResetAt": "2027-01-07T15:07:00+09:00"
     },
     {
@@ -31,8 +31,8 @@
       "id": "colab",
       "name": "Google Colab",
       "status": "ok",
-      "balanceCU": 189.63,
-      "balanceText": "残り 189.63 CU"
+      "balanceCU": 188.37,
+      "balanceText": "残り 188.37 CU"
     }
   ]
 }
