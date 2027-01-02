@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:22:16.022547+09:00",
+  "generatedAt": "2027-01-02T20:49:14.897483+09:00",
   "services": [
     {
       "id": "claude",
@@ -11,14 +11,14 @@
       "id": "muse",
       "name": "Muse（パワープラン）",
       "status": "ok",
-      "weeklyUsedPercent": 29,
+      "weeklyUsedPercent": 30,
       "weeklyResetAt": "2027-01-07T15:07:00+09:00"
     },
     {
       "id": "grok",
       "name": "Grok",
       "status": "ok",
-      "weeklyUsedPercent": 44,
+      "weeklyUsedPercent": 46,
       "weeklyResetAt": "2027-01-06T16:06:30.828000+09:00"
     },
     {
@@ -31,8 +31,8 @@
       "id": "colab",
       "name": "Google Colab",
       "status": "ok",
-      "balanceCU": 187.96,
-      "balanceText": "残り 187.96 CU"
+      "balanceCU": 187.85,
+      "balanceText": "残り 187.85 CU"
     }
   ]
 }
